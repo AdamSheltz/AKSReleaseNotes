@@ -61,6 +61,10 @@ FEEDS = {
     ("Control plane & add-ons", "Workload Identity"): "Azure/azure-workload-identity",
     ("Control plane & add-ons", "KEDA"): "kedacore/keda",
     ("Control plane & add-ons", "Gatekeeper (Azure Policy)"): "open-policy-agent/gatekeeper",
+    ("GPU", "NVIDIA GPU Operator"): "NVIDIA/gpu-operator",
+    ("GPU", "NVIDIA device plugin"): "NVIDIA/k8s-device-plugin",
+    ("GPU", "DCGM exporter"): "NVIDIA/dcgm-exporter",
+    ("GPU", "NVIDIA DRA driver"): "NVIDIA/k8s-dra-driver-gpu",
 }
 
 ATOM = "{http://www.w3.org/2005/Atom}"
